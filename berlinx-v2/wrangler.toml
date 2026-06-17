@@ -1,0 +1,19 @@
+name = "berlinx"
+compatibility_date = "2026-06-17"
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "berlinx-db"
+database_id = "YOUR_DB_ID"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "YOUR_KV_ID"
+
+[vars]
+WHATSAPP_NUMBER = "20112928881435"
+ADMIN_EMAIL = "bebew8727@gmail.com"
+SITE_URL = "https://berlinx.online"

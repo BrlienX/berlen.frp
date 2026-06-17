@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berlin X | Professional GSM Unlock Services</title>
+<meta name="description" content="Fast, reliable Samsung FRP removal, MDM unlock, carrier unlocks. 24/7 support with 99% success rate.">
+<meta property="og:title" content="Berlin X - Professional GSM Unlock Services">
+<meta property="og:description" content="Fast, reliable Samsung FRP removal, MDM unlock, carrier unlocks. 24/7 support.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://berlinx.online">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        orange: { DEFAULT: '#ff6b00', light: '#ff8533', dark: '#cc5500', glow: 'rgba(255,107,0,0.3)' },
+        green: { DEFAULT: '#00e676', light: '#69f0ae', dark: '#00c853', glow: 'rgba(0,230,118,0.3)' },
+        wa: { DEFAULT: '#25D366', dark: '#128C7E' },
+        dark: { DEFAULT: '#0a0a0a', card: '#1a1a1a', hover: '#252525', border: 'rgba(255,255,255,0.08)' }
+      },
+      fontFamily: { sans: ['Inter','sans-serif'], mono: ['JetBrains Mono','monospace'] }
+    }
+  }
+}
+</script>
+<style>
+*{font-family:'Inter',sans-serif;}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+::selection{background:rgba(255,107,0,0.3);color:#fff;}
+::-webkit-scrollbar{width:6px;}::-webkit-scrollbar-track{background:#0a0a0a;}::-webkit-scrollbar-thumb{background:#ff6b00;border-radius:3px;}
+.glass{background:rgba(26,26,26,0.8);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.08);}
+.gradient-text{background:linear-gradient(135deg,#ff6b00,#00e676);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.card-hover{transition:all 0.4s cubic-bezier(0.4,0,0.2,1);}
+.card-hover:hover{transform:translateY(-8px);border-color:rgba(255,107,0,0.3);box-shadow:0 25px 50px rgba(255,107,0,0.15);}
+.btn-primary{background:linear-gradient(135deg,#ff6b00,#cc5500);transition:all 0.3s ease;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,107,0,0.4);}
+.btn-wa{background:linear-gradient(135deg,#25D366,#128C7E);transition:all 0.3s ease;}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 15px 40px rgba(37,211,102,0.5);}
+.input-field{background:rgba(10,10,10,0.8);border:1.5px solid rgba(255,255,255,0.08);transition:all 0.3s ease;}
+.input-field:focus{border-color:#ff6b00;box-shadow:0 0 0 3px rgba(255,107,0,0.1);outline:none;}
+.toast{position:fixed;bottom:2rem;right:2rem;padding:1rem 1.5rem;border-radius:1rem;background:#1a1a1a;border:1px solid rgba(255,255,255,0.08);color:#fff;transform:translateY(100px);opacity:0;transition:all 0.3s ease;z-index:9999;display:flex;align-items:center;gap:0.75rem;}
+.toast.show{transform:translateY(0);opacity:1;}
+.toast-success{border-color:#00e676;}
+.toast-error{border-color:#ff4444;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.7;transform:scale(1.05);}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+@keyframes shimmer{0%{background-position:-200% 0;}100%{background-position:200% 0;}}
+.loading-spinner{width:20px;height:20px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.reveal.active{opacity:1;transform:translateY(0);}
+.tab-active{background:linear-gradient(135deg,#ff6b00,#cc5500);color:#fff;}
+.status-pending{background:rgba(255,107,0,0.2);color:#ff8533;}
+.status-processing{background:rgba(98,126,234,0.2);color:#627eea;}
+.status-completed{background:rgba(0,230,118,0.2);color:#00e676;}
+.status-paid{background:rgba(0,230,118,0.2);color:#00e676;}
+.status-unpaid{background:rgba(255,68,68,0.2);color:#ff4444;}
+</style>
+</head>
+<body>
+
+<!-- Toast -->
+<div id="toast-container"></div>
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <a href="#" class="flex items-center gap-3" onclick="showSection('home')">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange to-orange-dark flex items-center justify-center font-bold text-white shadow-lg shadow-orange/30">B</div>
+        <span class="text-xl font-bold">Berlin<span class="text-orange">X</span></span>
+      </a>
+      <div class="hidden md:flex items-center gap-1">
+        <button onclick="showSection('home')" class="nav-btn px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-white hover:bg-white/5 transition">Home</button>
+        <button onclick="showSection('services')" class="nav-btn px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-white hover:bg-white/5 transition">Services</button>
+        <button onclick="showSection('track')" class="nav-btn px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-white hover:bg-white/5 transition">Track</button>
+        <button onclick="showSection('contact')" class="nav-btn px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-white hover:bg-white/5 transition">Contact</button>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/20112928881435" target="_blank" class="hidden sm:flex items-center gap-2 px-4 py-2 rounded-xl bg-green-600/20 text-green-400 hover:bg-green-600/30 transition text-sm font-medium">
+          <i class="fab fa-whatsapp"></i><span>Support</span>
+        </a>
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-xl bg-white/5"><i class="fas fa-bars text-gray-400"></i></button>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/5">
+    <div class="px-4 py-4 space-y-2">
+      <button onclick="showSection('home');toggleMobileMenu()" class="w-full text-left px-4 py-3 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition">Home</button>
+      <button onclick="showSection('services');toggleMobileMenu()" class="w-full text-left px-4 py-3 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition">Services</button>
+      <button onclick="showSection('track');toggleMobileMenu()" class="w-full text-left px-4 py-3 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition">Track Order</button>
+      <button onclick="showSection('contact');toggleMobileMenu()" class="w-full text-left px-4 py-3 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition">Contact</button>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-16">
+
+<!-- HOME -->
+<section id="home-section" class="section">
+  <div class="relative min-h-[90vh] flex items-center justify-center px-4 overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-orange/10 rounded-full blur-[128px]"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-green/10 rounded-full blur-[128px]"></div>
+    </div>
+    <div class="relative max-w-5xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm mb-8 animate-[fadeInUp_0.8s_ease]">
+        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+        <span class="text-gray-300">🚀 Instant Delivery Available 24/7</span>
+      </div>
+      <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black mb-6 leading-[1.1] tracking-tight">
+        Unlock Your<br><span class="gradient-text">Device Freedom</span>
+      </h1>
+      <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+        Professional unlocking solutions for Samsung, iPhone, Tecno, Infinix, and more. Fast, reliable, and secure.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4 mb-16">
+        <button onclick="showSection('services')" class="btn-primary px-8 py-4 rounded-2xl font-bold text-white text-lg shadow-lg shadow-orange/30">
+          Browse Services <i class="fas fa-arrow-right ml-2"></i>
+        </button>
+        <button onclick="showSection('track')" class="px-8 py-4 rounded-2xl glass font-semibold text-gray-300 hover:text-white hover:bg-white/10 transition text-lg">
+          Track Order
+        </button>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
+        <div class="glass rounded-2xl p-4"><div class="text-2xl font-bold text-orange font-mono">50K+</div><div class="text-xs text-gray-500 mt-1">Devices Unlocked</div></div>
+        <div class="glass rounded-2xl p-4"><div class="text-2xl font-bold text-orange font-mono">99%</div><div class="text-xs text-gray-500 mt-1">Success Rate</div></div>
+        <div class="glass rounded-2xl p-4"><div class="text-2xl font-bold text-orange font-mono">24/7</div><div class="text-xs text-gray-500 mt-1">Support</div></div>
+        <div class="glass rounded-2xl p-4"><div class="text-2xl font-bold text-orange font-mono">5⭐</div><div class="text-xs text-gray-500 mt-1">Rating</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose <span class="gradient-text">Berlin X</span>?</h2>
+        <p class="text-gray-400 max-w-xl mx-auto">Fastest and most reliable unlocking services in the industry</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-orange/10 flex items-center justify-center mb-6 text-orange text-2xl"><i class="fas fa-bolt"></i></div>
+          <h3 class="text-xl font-bold mb-3">Instant Delivery</h3>
+          <p class="text-gray-400 text-sm">Most services completed within minutes. No waiting days.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-green/10 flex items-center justify-center mb-6 text-green text-2xl"><i class="fas fa-shield-alt"></i></div>
+          <h3 class="text-xl font-bold mb-3">100% Secure</h3>
+          <p class="text-gray-400 text-sm">Encrypted data, secure payments, never shared.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-orange/10 flex items-center justify-center mb-6 text-orange text-2xl"><i class="fas fa-headset"></i></div>
+          <h3 class="text-xl font-bold mb-3">24/7 Support</h3>
+          <p class="text-gray-400 text-sm">Always available via WhatsApp for any questions.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-green/10 flex items-center justify-center mb-6 text-green text-2xl"><i class="fas fa-undo"></i></div>
+          <h3 class="text-xl font-bold mb-3">Money Back</h3>
+          <p class="text-gray-400 text-sm">Full refund if we cannot unlock your device.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-orange/10 flex items-center justify-center mb-6 text-orange text-2xl"><i class="fas fa-mobile-alt"></i></div>
+          <h3 class="text-xl font-bold mb-3">All Brands</h3>
+          <p class="text-gray-400 text-sm">Samsung, iPhone, Tecno, Infinix, Itel, Xiaomi, OPPO, Huawei, Nokia.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 card-hover reveal">
+          <div class="w-14 h-14 rounded-2xl bg-green/10 flex items-center justify-center mb-6 text-green text-2xl"><i class="fas fa-certificate"></i></div>
+          <h3 class="text-xl font-bold mb-3">Official Methods</h3>
+          <p class="text-gray-400 text-sm">Only verified unlocking methods. No risky hacks.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services-section" class="section hidden">
+  <div class="py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Our <span class="gradient-text">Services</span></h2>
+        <p class="text-gray-400">Select your device brand</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-2 mb-10" id="category-tabs">
+        <button onclick="filterCategory('all')" class="category-tab tab-active px-5 py-2.5 rounded-xl text-sm font-semibold transition" data-category="all">All</button>
+        <button onclick="filterCategory('samsung_frp')" class="category-tab px-5 py-2.5 rounded-xl text-sm font-semibold text-gray-400 hover:text-white bg-white/5 transition" data-category="samsung_frp"><i class="fab fa-android mr-1"></i> Samsung</button>
+        <button onclick="filterCategory('tecno_mdm')" class="category-tab px-5 py-2.5 rounded-xl text-sm font-semibold text-gray-400 hover:text-white bg-white/5 transition" data-category="tecno_mdm"><i class="fas fa-mobile mr-1"></i> Tecno/Itel</button>
+        <button onclick="filterCategory('iphone')" class="category-tab px-5 py-2.5 rounded-xl text-sm font-semibold text-gray-400 hover:text-white bg-white/5 transition" data-category="iphone"><i class="fab fa-apple mr-1"></i> iPhone</button>
+        <button onclick="filterCategory('other')" class="category-tab px-5 py-2.5 rounded-xl text-sm font-semibold text-gray-400 hover:text-white bg-white/5 transition" data-category="other"><i class="fas fa-th mr-1"></i> Others</button>
+      </div>
+      <div id="products-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="col-span-full text-center py-20"><div class="loading-spinner mx-auto mb-4"></div><p class="text-gray-500">Loading services...</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACK -->
+<section id="track-section" class="section hidden">
+  <div class="min-h-[80vh] flex items-center justify-center px-4 py-12">
+    <div class="max-w-md w-full">
+      <div class="text-center mb-8 reveal">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-orange to-orange-dark flex items-center justify-center mx-auto mb-4 shadow-lg shadow-orange/30">
+          <i class="fas fa-search text-2xl text-white"></i>
+        </div>
+        <h2 class="text-3xl font-bold mb-2">Track Your <span class="gradient-text">Order</span></h2>
+        <p class="text-gray-400 text-sm">Enter your order details</p>
+      </div>
+      <div class="glass rounded-3xl p-8 reveal">
+        <form id="track-form" onsubmit="trackOrder(event)">
+          <div class="space-y-4">
+            <div><label class="block text-sm font-medium text-gray-400 mb-2">Order ID</label><input type="number" id="track-order-id" required class="input-field w-full px-4 py-3.5 rounded-xl text-white placeholder-gray-500 font-mono" placeholder="e.g. 123"></div>
+            <div><label class="block text-sm font-medium text-gray-400 mb-2">Email Address</label><input type="email" id="track-email" required class="input-field w-full px-4 py-3.5 rounded-xl text-white placeholder-gray-500" placeholder="your@email.com"></div>
+          </div>
+          <button type="submit" id="track-btn" class="w-full mt-6 py-4 rounded-2xl btn-primary font-bold text-white"><span>Track Order</span></button>
+        </form>
+      </div>
+      <div id="track-result" class="hidden mt-6 glass rounded-3xl p-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact-section" class="section hidden">
+  <div class="min-h-[80vh] flex items-center justify-center px-4 py-12">
+    <div class="max-w-4xl w-full">
+      <div class="text-center mb-12 reveal">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="text-gray-400">We are here 24/7</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <a href="https://wa.me/20112928881435" target="_blank" class="glass rounded-2xl p-8 card-hover group text-center reveal">
+          <div class="w-16 h-16 rounded-2xl bg-green/20 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition"><i class="fab fa-whatsapp text-3xl text-green-400"></i></div>
+          <h3 class="text-xl font-bold mb-2">WhatsApp</h3><p class="text-gray-400 text-sm mb-4">Fastest response</p><span class="text-green-400 font-semibold font-mono">+20 112 928 81435</span>
+        </a>
+        <div class="glass rounded-2xl p-8 text-center reveal">
+          <div class="w-16 h-16 rounded-2xl bg-orange/20 flex items-center justify-center mx-auto mb-4"><i class="fas fa-envelope text-3xl text-orange"></i></div>
+          <h3 class="text-xl font-bold mb-2">Email</h3><p class="text-gray-400 text-sm mb-4">Detailed inquiries</p><span class="text-orange font-semibold">bebew8727@gmail.com</span>
+        </div>
+        <div class="glass rounded-2xl p-8 text-center reveal">
+          <div class="w-16 h-16 rounded-2xl bg-orange/20 flex items-center justify-center mx-auto mb-4"><i class="fas fa-clock text-3xl text-orange"></i></div>
+          <h3 class="text-xl font-bold mb-2">Working Hours</h3><p class="text-gray-400 text-sm mb-4">Always available</p><span class="text-orange font-semibold">24/7 Online</span>
+        </div>
+        <div class="glass rounded-2xl p-8 text-center reveal">
+          <div class="w-16 h-16 rounded-2xl bg-green/20 flex items-center justify-center mx-auto mb-4"><i class="fas fa-globe text-3xl text-green-400"></i></div>
+          <h3 class="text-xl font-bold mb-2">Website</h3><p class="text-gray-400 text-sm mb-4">Place orders online</p><span class="text-green-400 font-semibold">berlinx.online</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ORDER MODAL -->
+<div id="order-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+  <div class="bg-[#0a0a0a] border border-white/10 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto relative animate-[fadeInUp_0.5s_ease]">
+    <div class="sticky top-0 bg-[#0a0a0a] border-b border-white/10 p-6 rounded-t-3xl z-10">
+      <button onclick="closeOrderModal()" class="absolute top-4 right-4 w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 flex items-center justify-center transition"><i class="fas fa-times text-gray-400"></i></button>
+      <h3 class="text-2xl font-bold gradient-text pr-12" id="modal-title">Service</h3>
+      <p class="text-gray-400 text-sm mt-1" id="modal-desc">Description</p>
+    </div>
+    <div class="p-6 space-y-6">
+      <div class="glass rounded-2xl p-5">
+        <div class="flex justify-between items-center mb-3"><span class="text-gray-400">Original Price</span><span class="text-lg" id="modal-original-price">$0.00</span></div>
+        <div class="flex justify-between items-center mb-3 text-green-400 hidden" id="discount-row"><span>Discount</span><span id="modal-discount">-$0.00</span></div>
+        <div class="border-t border-white/10 pt-3 flex justify-between items-center"><span class="font-semibold">Total</span><span class="text-3xl font-bold text-green-400 font-mono" id="modal-price">$0.00</span></div>
+        <div class="flex items-center gap-2 mt-3 text-sm text-gray-500"><i class="fas fa-clock text-orange"></i><span id="modal-delivery">Minutes</span></div>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-400 mb-2">Coupon Code (Optional)</label>
+        <div class="flex gap-2">
+          <input type="text" id="coupon-code" class="input-field flex-1 px-4 py-3 rounded-xl text-white uppercase placeholder-gray-500 font-mono" placeholder="ENTER CODE">
+          <button onclick="applyCoupon()" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-sm font-semibold transition">Apply</button>
+        </div>
+        <p id="coupon-message" class="text-xs mt-2 hidden"></p>
+      </div>
+      <form id="order-form" onsubmit="submitOrder(event)">
+        <input type="hidden" id="product-id"><input type="hidden" id="applied-coupon" value="">
+        <div class="space-y-4">
+          <div><label class="block text-sm font-medium text-gray-400 mb-2"><i class="fas fa-fingerprint mr-1 text-orange"></i> IMEI Number *</label><input type="text" id="imei" required pattern="[0-9]{15}" maxlength="15" class="input-field w-full px-4 py-3.5 rounded-xl text-white placeholder-gray-500 font-mono tracking-wider" placeholder="000000000000000"><p class="text-xs text-gray-500 mt-1">Dial *#06# to get IMEI</p></div>
+          <div><label class="block text-sm font-medium text-gray-400 mb-2"><i class="fas fa-envelope mr-1 text-orange"></i> Email *</label><input type="email" id="email" required class="input-field w-full px-4 py-3.5 rounded-xl text-white placeholder-gray-500" placeholder="your@email.com"></div>
+          <div><label class="block text-sm font-medium text-gray-400 mb-2"><i class="fab fa-whatsapp mr-1 text-green-400"></i> WhatsApp (Optional)</label><input type="tel" id="phone" class="input-field w-full px-4 py-3.5 rounded-xl text-white placeholder-gray-500" placeholder="+20 112 928 81435"></div>
+        </div>
+        <button type="submit" id="submit-order-btn" class="w-full mt-6 py-4 rounded-2xl btn-primary font-bold text-white text-lg flex items-center justify-center gap-2"><span>Place Order</span><i class="fas fa-arrow-right"></i></button>
+        <div class="flex items-center justify-center gap-4 mt-4 text-xs text-gray-500"><span class="flex items-center gap-1"><i class="fas fa-lock text-green-400"></i> Secure</span><span class="flex items-center gap-1"><i class="fas fa-shield-alt text-orange"></i> Encrypted</span><span class="flex items-center gap-1"><i class="fas fa-undo text-orange"></i> Refund</span></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div id="success-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+  <div class="bg-[#0a0a0a] border border-white/10 rounded-3xl max-w-md w-full p-8 text-center animate-[fadeInUp_0.5s_ease]">
+    <div class="w-20 h-20 rounded-full bg-green/20 flex items-center justify-center mx-auto mb-6 animate-[float_3s_ease-in-out_infinite]"><i class="fas fa-check text-4xl text-green-400"></i></div>
+    <h3 class="text-2xl font-bold mb-2">Order Placed!</h3>
+    <p class="text-gray-400 mb-6">We will contact you via WhatsApp shortly.</p>
+    <div class="glass rounded-2xl p-4 mb-6 text-left">
+      <div class="flex justify-between items-center mb-2"><span class="text-gray-400 text-sm">Order ID</span><span class="font-mono font-bold" id="success-order-id">#---</span></div>
+      <div class="flex justify-between items-center mb-2"><span class="text-gray-400 text-sm">Service</span><span class="font-semibold text-sm" id="success-product">---</span></div>
+      <div class="flex justify-between items-center"><span class="text-gray-400 text-sm">Total</span><span class="font-bold text-green-400 font-mono" id="success-price">$0.00</span></div>
+    </div>
+    <div class="space-y-3">
+      <a id="whatsapp-link" href="#" target="_blank" class="flex items-center justify-center gap-2 w-full py-4 rounded-2xl btn-wa text-white font-bold transition"><i class="fab fa-whatsapp text-xl"></i><span>Contact on WhatsApp</span></a>
+      <button onclick="closeSuccessModal();showSection('track')" class="w-full py-3 rounded-2xl glass text-gray-400 hover:text-white transition">Track Your Order</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="border-t border-white/5 py-12 px-4 mt-20">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-4 gap-8 mb-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4"><div class="w-8 h-8 rounded-lg bg-gradient-to-br from-orange to-orange-dark flex items-center justify-center font-bold text-white text-sm">B</div><span class="font-bold">Berlin X</span></div>
+        <p class="text-gray-500 text-sm">Professional unlocking services. Fast, secure, and reliable.</p>
+      </div>
+      <div><h4 class="font-semibold mb-4 text-orange text-sm uppercase tracking-wider">Services</h4><ul class="space-y-2 text-sm text-gray-500"><li><button onclick="showSection('services');filterCategory('samsung_frp')" class="hover:text-white transition">Samsung FRP</button></li><li><button onclick="showSection('services');filterCategory('tecno_mdm')" class="hover:text-white transition">Tecno MDM</button></li><li><button onclick="showSection('services');filterCategory('iphone')" class="hover:text-white transition">iPhone Unlock</button></li></ul></div>
+      <div><h4 class="font-semibold mb-4 text-orange text-sm uppercase tracking-wider">Support</h4><ul class="space-y-2 text-sm text-gray-500"><li><button onclick="showSection('track')" class="hover:text-white transition">Track Order</button></li><li><a href="https://wa.me/20112928881435" target="_blank" class="hover:text-white transition">WhatsApp</a></li></ul></div>
+      <div><h4 class="font-semibold mb-4 text-orange text-sm uppercase tracking-wider">Legal</h4><ul class="space-y-2 text-sm text-gray-500"><li><span class="hover:text-white transition cursor-pointer">Terms</span></li><li><span class="hover:text-white transition cursor-pointer">Privacy</span></li></ul></div>
+    </div>
+    <div class="border-t border-white/5 pt-8 text-center text-gray-600 text-sm"><p>2026 Berlin X. All rights reserved. | bebew8727@gmail.com</p></div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/20112928881435" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-gradient-to-br from-wa to-wa-dark flex items-center justify-center text-white text-2xl shadow-lg shadow-green/40 animate-[float_3s_ease-in-out_infinite] hover:scale-110 transition" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="app.js"></script>
+</body>
+</html>
